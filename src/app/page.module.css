@@ -1,142 +1,764 @@
-.page {
-  --background: #fafafa;
-  --foreground: #fff;
-
-  --text-primary: #000;
-  --text-secondary: #666;
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
-}
-
 .main {
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2rem;
+}
+
+.menu {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 63, 127, 0.07);
+}
+
+.menu h1 {
+  color: #003f7f;
+  margin-bottom: 0.5rem;
+}
+
+.menu p {
+  color: #5a6a7e;
+  margin-bottom: 1.5rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.card {
   display: flex;
-  flex: 1;
-  width: 100%;
-  max-width: 800px;
   flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+  gap: 0.5rem;
+  text-decoration: none;
+  background: #003f7f;
+  color: white;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border-left: 6px solid #fdb913;
 }
 
-.intro {
+.card span {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fdb913;
+}
+
+.card strong {
+  font-size: 1.05rem;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #003f7f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ejercicio1 {
+  min-height: 70vh;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
-}
-
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
-}
-
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
-}
-
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-.ctas {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
-}
-
-.ctas a {
-  display: flex;
-  justify-content: center;
   align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
-  cursor: pointer;
-  width: fit-content;
+  justify-content: center;
+}
+
+.ejercicio1 h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #003f7f;
+  margin-bottom: 0.5rem;
+}
+
+.ejercicio1 h2 {
+  font-size: 1.1rem;
   font-weight: 500;
+  color: #5a6a7e;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #fdb913;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+  font-family: monospace;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.main h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #003f7f;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+.container__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
-  }
+.container__list h2 {
+  grid-column: 1 / -1;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #001f3f;
+  margin-bottom: 0.5rem;
+}
 
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
+.container__list div {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 63, 127, 0.07);
+}
+
+.container__list h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #003f7f;
+  background: #e6f1fb;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  border-left: 3px solid #fdb913;
+}
+
+.container__list ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.container__list li {
+  font-size: 0.85rem;
+  color: #5a6a7e;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #f0f4f8;
+}
+
+.container__list li strong {
+  color: #1a2332;
+  font-weight: 600;
+}
+
+/* Ejercicio 3 - Calculadora */
+
+.calculadora {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 460px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.1);
+}
+
+.calculadora h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #003f7f;
+  text-align: center;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.calculadora input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  outline: none;
+}
+
+.calculadora input:focus {
+  border-color: #003f7f;
+  box-shadow: 0 0 0 3px rgba(0, 63, 127, 0.1);
+}
+
+.botonesCalculadora {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.botonesCalculadora button,
+.limpiar {
+  padding: 0.65rem;
+  background: #003f7f;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botonesCalculadora button:hover {
+  background: #fdb913;
+  color: #001f3f;
+}
+
+.limpiar {
+  width: 100%;
+  margin-top: 0.75rem;
+  background: #fdb913;
+  color: #001f3f;
+}
+
+.resultado {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #003f7f;
+  background: #e6f1fb;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.error {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #c0392b;
+  background: #fdecea;
+  border: 1px solid #f5c6c2;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+/* Ejercicio 4 - Tabla de Multiplicar */
+
+.tablaMultiplicar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.1);
+}
+
+.tablaMultiplicar h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #003f7f;
+  text-align: center;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.tablaMultiplicar label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a2332;
+  margin-bottom: 0.75rem;
+}
+
+.tablaMultiplicar input {
+  width: 100px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 0.95rem;
+  text-align: center;
+  outline: none;
+}
+
+.tablaMultiplicar input:focus {
+  border-color: #003f7f;
+  box-shadow: 0 0 0 3px rgba(0, 63, 127, 0.1);
+}
+
+.tablaMultiplicar button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  background: #fdb913;
+  color: #001f3f;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  margin: 1rem 0;
+}
+
+.tablaMultiplicar button:hover {
+  background: #c9920e;
+}
+
+.tablaMultiplicar ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.4rem;
+}
+
+.tablaMultiplicar li {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.45rem 0.75rem;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #003f7f;
+  font-weight: 600;
+}
+
+.tablaMultiplicar li:nth-child(even) {
+  background: #e6f1fb;
+}
+
+/* Complementario 1 aplicado al Ejercicio 2 - Equipos con fotografías */
+
+.equiposFotos {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.equiposFotos h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #003f7f;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.equiposFotos h2 {
+  color: #001f3f;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.gridEquiposFotos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.equipoCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.08);
+}
+
+.equipoCard h3 {
+  color: #003f7f;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #fdb913;
+  padding-left: 0.75rem;
+}
+
+.jugadoresGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.jugadorCard {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 63, 127, 0.06);
+}
+
+.jugadorFoto {
+  border-radius: 50%;
+  border: 4px solid #fdb913;
+  margin-bottom: 0.75rem;
+}
+
+.jugadorCard h4 {
+  font-size: 1rem;
+  color: #003f7f;
+  margin-bottom: 0.5rem;
+}
+
+.jugadorCard p {
+  font-size: 0.85rem;
+  color: #5a6a7e;
+  margin: 0.25rem 0;
+}
+
+.jugadorCard strong {
+  color: #001f3f;
+}
+
+@media (max-width: 900px) {
+  .jugadoresGrid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
-  }
-
-  .intro {
-    gap: 16px;
-  }
-
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
+@media (max-width: 500px) {
+  .jugadoresGrid {
+    grid-template-columns: 1fr;
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
+/* Complementario 2 aplicado al Ejercicio 3 - Historial */
 
-  .page {
-    --background: #000;
-    --foreground: #000;
+.historialHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+}
 
-    --text-primary: #ededed;
-    --text-secondary: #999;
+.historialHeader h3 {
+  font-size: 1rem;
+  color: #003f7f;
+  margin: 0;
+}
 
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
-  }
+.historialHeader button {
+  background: #c0392b;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.historialHeader button:hover {
+  background: #922b21;
+}
+
+.historialLista {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.historialLista li {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #fdb913;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: #003f7f;
+  font-weight: 600;
+}
+
+.sinHistorial {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  color: #5a6a7e;
+  padding: 0.75rem;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* Tarea 1 - Contador con TypeScript */
+
+.contadorCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  margin: 2rem auto;
+  text-align: center;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.1);
+}
+
+.contadorCard h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #003f7f;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.contadorValor {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: #003f7f;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 800;
+  border: 6px solid #fdb913;
+}
+
+.contadorBotones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.contadorBotones button,
+.reiniciarContador {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contadorBotones button {
+  background: #003f7f;
+  color: #ffffff;
+}
+
+.contadorBotones button:hover {
+  background: #fdb913;
+  color: #001f3f;
+}
+
+.reiniciarContador {
+  width: 100%;
+  margin-top: 0.75rem;
+  background: #e6f1fb;
+  color: #003f7f;
+  border: 1px solid #bfdbfe;
+}
+
+.reiniciarContador:hover {
+  background: #dbeafe;
+}
+
+.contadorMensaje {
+  margin-top: 1rem;
+  background: #fdecea;
+  color: #c0392b;
+  border: 1px solid #f5c6c2;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* Tarea 2 - Conversor de temperaturas */
+
+.conversorCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.1);
+}
+
+.conversorCard h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #003f7f;
+  text-align: center;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.conversorCard label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a2332;
+  margin-bottom: 0.9rem;
+}
+
+.conversorCard input,
+.conversorCard select {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #ffffff;
+}
+
+.conversorCard input:focus,
+.conversorCard select:focus {
+  border-color: #003f7f;
+  box-shadow: 0 0 0 3px rgba(0, 63, 127, 0.1);
+}
+
+.conversorCard button,
+.limpiarConversor {
+  width: 100%;
+  padding: 0.75rem;
+  background: #003f7f;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.conversorCard button:hover {
+  background: #fdb913;
+  color: #001f3f;
+}
+
+.limpiarConversor {
+  background: #e6f1fb !important;
+  color: #003f7f !important;
+  border: 1px solid #bfdbfe !important;
+}
+
+/* Tarea 3 - Formulario de login tipado */
+
+.loginCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 460px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0, 63, 127, 0.1);
+}
+
+.loginCard h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #003f7f;
+  text-align: center;
+  border-bottom: 3px solid #fdb913;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.loginCard form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.loginCard label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a2332;
+}
+
+.loginCard input {
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.loginCard input:focus {
+  border-color: #003f7f;
+  box-shadow: 0 0 0 3px rgba(0, 63, 127, 0.1);
+}
+
+.loginCheckbox {
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: 600 !important;
+}
+
+.loginCheckbox input {
+  width: auto;
+}
+
+.loginCard button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #003f7f;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.loginCard button:hover {
+  background: #fdb913;
+  color: #001f3f;
+}
+
+.limpiarLogin {
+  background: #e6f1fb !important;
+  color: #003f7f !important;
+  border: 1px solid #bfdbfe !important;
+}
+
+.loginExito {
+  margin-top: 1rem;
+  background: #eafaf1;
+  color: #1e8449;
+  border: 1px solid #a9dfbf;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.loginError {
+  margin-top: 1rem;
+  background: #fdecea;
+  color: #c0392b;
+  border: 1px solid #f5c6c2;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
 }

@@ -1,66 +1,51 @@
-import Image from "next/image";
+import Link from "next/link";
 import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className={styles.main}>
+      <section className={styles.menu}>
+        <h1>Guía 2 - Diseño y Programación de Software Multiplataforma</h1>
+        <p>Selecciona el ejercicio que deseas visualizar.</p>
+
+        <div className={styles.cards}>
+          <Link href="/ejercicio1" className={styles.card}>
+            <span>Ejercicio 1</span>
+            <strong>Hola Mundo — JSX Básico con TypeScript</strong>
+          </Link>
+
+          <Link href="/ejercicio2" className={styles.card}>
+            <span>Ejercicio 2</span>
+            <strong>Equipos de Fútbol — Interfaces y Listas</strong>
+          </Link>
+
+          <Link href="/ejercicio3" className={styles.card}>
+            <span>Ejercicio 3</span>
+            <strong>Calculadora — useState Tipado y Manejo de Eventos</strong>
+          </Link>
+
+          <Link href="/ejercicio4" className={styles.card}>
+            <span>Ejercicio 4</span>
+            <strong>Tabla de Multiplicar — useState Múltiple y Array Dinámico</strong>
+          </Link>
+
+          <Link href="/tarea1" className={styles.card}>
+            <span>Tarea 1</span>
+            <strong>Contador con TypeScript</strong>
+          </Link>
+
+          <Link href="/tarea2" className={styles.card}>
+            <span>Tarea 2</span>
+            <strong>Conversor de temperaturas tipado</strong>
+          </Link>
+
+          <Link href="/tarea3" className={styles.card}>
+            <span>Tarea 3</span>
+            <strong>Formulario de login tipado</strong>
+          </Link>
+
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }
